@@ -1,0 +1,78 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap");
+
+body {
+  background: #111;
+  padding: 35px;
+  font-family: "Inter", sans-serif;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+/* search bar  */
+
+.search-input {
+  flex: 1;
+  height: 50px;
+  background: transparent;
+  border: 2px solid #ccc;
+  color: white;
+  font-size: 16px;
+  padding: 0 15px;
+  border-radius: 4px;
+}
+
+/* Buttons */
+.btn {
+  height: 50px;
+  min-width: 220px;
+  background: transparent;
+  border: 1px solid #ccc;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+  white-space: nowrap; /* prevents text wrap */
+}
+
+.btn:hover {
+  background: #222;
+}
+
+table {
+  width: 100%;
+}
+tr {
+  padding: 10px;
+  border-bottom: 3px solid white;
+  color: white;
+}
+
+tr .profile {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.profile img {
+  width: 30px;
+  height: 30px;
+}
+
+.red {
+  color: red;
+}
+
+.green {
+  color: green;
+}
+
+.separator {
+  height: 1px;
+  background-color: white;
+  opacity: 0.6;
+}
